@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+.venv/
+build/
+*.o
+*.elf
+*.dSYM/
+__pycache__/
+.ipynb_checkpoints/
+build-*/
+cmake-build-*/
